@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>رزان جمعة موسى سعود | تطبيقات الذكاء الاصطناعي</title>
+  <meta name="description" content="معرض أعمال رزان جمعة موسى سعود: صور وفيديو وألعاب متصفح مصنوعة بتطبيقات الذكاء الاصطناعي.">
+  <meta name="theme-color" content="#0D1222">
+  <meta name="color-scheme" content="dark light">
+
+  <!-- يضبط الوضع واللغة قبل رسم الصفحة لتفادي الوميض -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null, l = null;
+      try { t = localStorage.getItem('rz-theme'); l = localStorage.getItem('rz-lang'); } catch (e) {}
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      d.setAttribute('data-theme', t);
+      if (l === 'en') { d.lang = 'en'; d.dir = 'ltr'; }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a class="skip" href="#work" data-i18n="skip">انتقل إلى الأعمال</a>
+
+  <header class="site-header">
+    <div class="container site-header__row">
+      <a class="brand" href="#top" data-i18n="brand">رزان سعود</a>
+      <nav class="nav" aria-label="الأقسام" data-i18n-aria="nav.aria">
+        <a href="#work" data-i18n="nav.work">الأعمال</a>
+        <a href="#about" data-i18n="nav.about">عني</a>
+        <a href="#more" data-i18n="nav.more">مشاريع أخرى</a>
+        <a href="#contact" data-i18n="nav.contact">تواصل</a>
+      </nav>
+      <div class="tools">
+        <button class="tool" id="langBtn" type="button" data-cursor="grow" aria-label="Switch to English">EN</button>
+        <button class="tool" id="themeBtn" type="button" data-cursor="grow" aria-label="تبديل الوضع الفاتح والداكن" data-i18n-aria="theme.aria">
+          <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- القسم الرئيسي -->
+    <section class="hero container" aria-labelledby="heroTitle">
+      <div class="hero__text">
+        <h1 class="hero__title" id="heroTitle">
+          <span class="line" data-i18n="hero.l1">أحوّل الأوامر</span>
+          <span class="line" data-i18n="hero.l2">إلى صور وفيديو</span>
+          <span class="line" data-i18n="hero.l3">وألعاب تعمل.</span>
+        </h1>
+        <p class="hero__lead" data-i18n="hero.lead">أنا رزان جمعة موسى سعود، أعمل في تطبيقات الذكاء الاصطناعي. كل عمل هنا بدأ بأمر كتبته بعناية، ثم راجعته وعدّلته حتى صار صالحًا للاستخدام.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#work" data-cursor="grow" data-i18n="hero.cta1">شاهد الأعمال</a>
+          <a class="btn btn--ghost" href="https://razansaoudjob-del.github.io/gold_express.html/" target="_blank" rel="noopener" data-cursor="open" data-i18n="hero.cta2">العب «قطار الذهب»</a>
+        </div>
+      </div>
+      <figure class="hero__figure">
+        <div class="arch">
+          <img src="assets/img/damascus.webp" width="1024" height="1024" fetchpriority="high" decoding="async"
+               alt="مدينة دمشق عند شروق الشمس من جبل قاسيون" data-i18n-alt="hero.alt">
+        </div>
+        <figcaption data-i18n="hero.cap">دمشق عند الشروق، صورة مولّدة بأمر من كتابة رزان.</figcaption>
+      </figure>
+    </section>
+
+    <!-- الأعمال -->
+    <section class="section container" id="work" aria-labelledby="workTitle">
+      <header class="section__head">
+        <h2 class="section__title" id="workTitle" data-i18n="work.title">أعمال مختارة</h2>
+        <p class="section__note" data-i18n="work.note">الصور مولّدة بالذكاء الاصطناعي من أوامر كتبتها رزان، وبعضها حُرّر بعد التوليد.</p>
+      </header>
+
+      <div class="grid">
+        <article class="card card--pepsi">
+          <figure class="card__media" data-cursor="grow"><img src="assets/img/pepsi.webp" width="1400" height="933" loading="lazy" decoding="async" alt="علبة بيبسي بين مكعبات الثلج المتطايرة" data-i18n-alt="p.pepsi.alt"></figure>
+          <div class="card__body"><h3 data-i18n="p.pepsi.t">منتج بين مكعبات الثلج</h3><p class="tag" data-i18n="p.pepsi.k">تصميم منتجات</p><p data-i18n="p.pepsi.d">صورة منتج واقعية، بعض المكعبات فيها متطاير لإحساس الانتعاش.</p></div>
+        </article>
+
+        <article class="card card--dell">
+          <figure class="card__media" data-cursor="grow"><img src="assets/img/dell.webp" width="1024" height="1024" loading="lazy" decoding="async" alt="بوستر إعلاني لابتوب Dell Latitude 3510 بتصميم داكن" data-i18n-alt="p.dell.alt"></figure>
+          <div class="card__body"><h3 data-i18n="p.dell.t">إعلان لابتوب Dell Latitude</h3><p class="tag" data-i18n="p.dell.k">منشور إعلاني</p><p data-i18n="p.dell.d">بوستر مربع بأسلوب داكن حديث، موجّه للعملاء العرب.</p></div>
+        </article>
+
+        <article class="card card--compare">
+          <div class="compare" id="compare" dir="ltr" data-cursor="drag">
+            <img class="compare__after" src="assets/img/after.webp" width="1344" height="756" loading="lazy" decoding="async" alt="صالة جلوس مفروشة بعد التحرير" data-i18n-alt="p.cmp.alt2">
+            <img class="compare__before" src="assets/img/before.webp" width="1400" height="788" loading="lazy" decoding="async" alt="غرفة فارغة قبل التحرير" data-i18n-alt="p.cmp.alt1">
+            <span class="compare__label compare__label--before" data-i18n="p.cmp.before">قبل</span>
+            <span class="compare__label compare__label--after" data-i18n="p.cmp.after">بعد</span>
+            <span class="compare__handle" aria-hidden="true"></span>
+            <input class="compare__range" type="range" min="0" max="100" value="50" aria-label="قارن بين الصورتين" data-i18n-aria="p.cmp.aria">
+          </div>
+          <div class="card__body"><h3 data-i18n="p.cmp.t">غرفة فارغة تصبح صالة جلوس</h3><p class="tag" data-i18n="p.cmp.k">تحرير الصور</p><p data-i18n="p.cmp.d">اسحب الشريط لمقارنة الصورة قبل التحرير وبعده.</p></div>
+        </article>
+
+        <article class="card card--palmyra">
+          <figure class="card__media" data-cursor="grow"><img src="assets/img/palmyra.webp" width="1344" height="756" loading="lazy" decoding="async" alt="آثار تدمر وأعمدتها في الساعة الذهبية" data-i18n-alt="p.pal.alt"></figure>
+          <div class="card__body"><h3 data-i18n="p.pal.t">تدمر في الساعة الذهبية</h3><p class="tag" data-i18n="p.pal.k">تصوير معماري</p><p data-i18n="p.pal.d">ثلث السماء العلوي تُرك فارغًا عمدًا ليتسع لنص الإعلان.</p></div>
+        </article>
+
+        <article class="card card--infinix">
+          <figure class="card__media" data-cursor="grow"><img src="assets/img/infinix.webp" width="1344" height="756" loading="lazy" decoding="async" alt="هاتف Infinix مفكك هندسيًا لإظهار أجزائه الداخلية" data-i18n-alt="p.inf.alt"></figure>
+          <div class="card__body"><h3 data-i18n="p.inf.t">هاتف Infinix بالتفكيك الهندسي</h3><p class="tag" data-i18n="p.inf.k">إنفوجرافيك</p><p data-i18n="p.inf.d">الشاشة واللوحة الأم والتبريد والكاميرا، كل جزء في موضعه من اليسار إلى اليمين.</p></div>
+        </article>
+
+        <article class="card card--bakery">
+          <figure class="card__media" data-cursor="grow"><img src="assets/img/bakery.webp" width="1400" height="788" loading="lazy" decoding="async" alt="مخبز عصري من الداخل بواجهات زجاجية ورفوف خشبية" data-i18n-alt="p.bak.alt"></figure>
+          <div class="card__body"><h3 data-i18n="p.bak.t">مخبز عصري من الداخل</h3><p class="tag" data-i18n="p.bak.k">مشهد تجاري</p><p data-i18n="p.bak.d">واجهات زجاجية ورفوف خشبية، والمكان كله ظاهر بوضوح.</p></div>
+        </article>
+
+        <article class="card card--surgical">
+          <figure class="card__media" data-cursor="grow"><img src="assets/img/surgical.webp" width="1400" height="788" loading="lazy" decoding="async" alt="فريق طبي في تدريب جراحي بالمنظار داخل بيئة محاكاة" data-i18n-alt="p.sur.alt"></figure>
+          <div class="card__body"><h3 data-i18n="p.sur.t">تدريب جراحي بالمنظار</h3><p class="tag" data-i18n="p.sur.k">صورة احترافية</p><p data-i18n="p.sur.d">بيئة محاكاة حديثة لتدريب الفرق الطبية.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- عني -->
+    <section class="section section--about" id="about" aria-labelledby="aboutTitle">
+      <div class="container about">
+        <h2 class="section__title" id="aboutTitle" data-i18n="about.title">الأمر الجيد يبدأ بفهم المنتج.</h2>
+        <div class="about__body">
+          <p data-i18n="about.p">أكتب أوامر تحدد الإضاءة والعدسة والجمهور والمساحة الفارغة للنص، ثم أراجع النتيجة وأعدّلها حتى تصلح لإعلان أو منشور أو صورة منتج.</p>
+          <ul class="skills">
+            <li data-i18n="s1">هندسة الأوامر</li>
+            <li data-i18n="s2">توليد الصور وتحريرها</li>
+            <li data-i18n="s3">إنتاج الفيديو والصوت</li>
+            <li data-i18n="s4">العروض التقديمية</li>
+            <li data-i18n="s5">التسويق على وسائل التواصل</li>
+            <li data-i18n="s6">ألعاب المتصفح بـ HTML</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- مشاريع أخرى -->
+    <section class="section container" id="more" aria-labelledby="moreTitle">
+      <header class="section__head">
+        <h2 class="section__title" id="moreTitle" data-i18n="more.title">خارج الصور</h2>
+        <p class="section__note" data-i18n="more.note">ألعاب وصفحات تجارية وأعمال فيديو.</p>
+      </header>
+      <ul class="rows">
+        <li><a class="row" href="https://razansaoudjob-del.github.io/gold_express.html/" target="_blank" rel="noopener" data-cursor="open"><span class="row__t">Gold Express</span><span class="row__d" data-i18n="r1.d">لعبة متصفح «قطار الذهب» مكتوبة بـ HTML</span><span class="row__go" data-i18n="open">فتح</span></a></li>
+        <li><a class="row" href="https://playabl.ai/en/@razansaoudjob/the-living-museum--6b1cf8d7671e3e520551c990?ref=share" target="_blank" rel="noopener" data-cursor="open"><span class="row__t">The Living Museum</span><span class="row__d" data-i18n="r2.d">لعبة منشورة على منصة playabl.ai</span><span class="row__go" data-i18n="open">فتح</span></a></li>
+        <li><a class="row" href="https://www.facebook.com/ZELLA.BAGS/?locale=ar_AR" target="_blank" rel="noopener" data-cursor="open"><span class="row__t">ZELLA BAGS</span><span class="row__d" data-i18n="r3.d">صفحة أعمال على فيسبوك لعلامة حقائب</span><span class="row__go" data-i18n="open">فتح</span></a></li>
+        <li class="row row--static"><span class="row__t" data-i18n="r4.t">فيديو وصوت</span><span class="row__d" data-i18n="r4.d">إعلان، ستوري بورد، فيديو تسريع زمني، وإعادة تصميم</span><span class="row__go"></span></li>
+        <li class="row row--static"><span class="row__t" data-i18n="r5.t">قصة أطفال مصورة</span><span class="row__d" data-i18n="r5.d">«الوحش الذي يسكن تحت سريري»، ثماني صفحات وغلاف بالعربية</span><span class="row__go"></span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <h2 class="footer__title" data-i18n="contact.title">عندك منتج أو فكرة تحتاج صورة أو فيديو أو لعبة؟</h2>
+      <!-- TODO: أضف رابط البريد أو الحساب المهني هنا: <a class="btn btn--primary" href="mailto:...">  -->
+      <a class="btn btn--primary" href="https://www.facebook.com/ZELLA.BAGS/?locale=ar_AR" target="_blank" rel="noopener" data-cursor="open" data-i18n="contact.cta">تواصل عبر صفحة الأعمال</a>
+      <p class="footer__legal" data-i18n="legal">© 2026 رزان جمعة موسى سعود</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/compare.js" defer></script>
+  <script src="js/cursor.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
